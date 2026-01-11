@@ -3,33 +3,98 @@
 [BASICS]|Python is which type of language?|A. High-level|B. Low-level|C. Machine language|D. Assembly|A
 [BASICS]|Which file extension is used for Python files?|A. .java|B. .py|C. .cpp|D. .txt|B
 [BASICS]|Which symbol is used for comments in Python?|A. //|B. #|C. /*|D. <!--|B
+[BASICS]|Python supports which programming paradigms?|A. OOP|B. Procedural|C. Functional|D. All of these|D
+[BASICS]|Which function is used to display output?|A. print()|B. input()|C. output()|D. show()|A
+[BASICS]|Python is case-sensitive?|A. Yes|B. No|C. Sometimes|D. None|A
+[BASICS]|Python files are saved with which extension?|A. .py|B. .txt|C. .java|D. .c|A
+[BASICS]|Which keyword is used to define a block in Python?|A. {}|B. begin-end|C. Indentation|D. []|C
+[BASICS]|What is the default data type for text?|A. int|B. float|C. str|D. bool|C
+[BASICS]|Python is interpreted or compiled?|A. Interpreted|B. Compiled|C. Both|D. None|A
+[BASICS]|Which symbol is used for multi-line comments?|A. ''' '''|B. //|C. #|D. <!-- -->|A
+[BASICS]|What is output of: print(2+3*5)?|A. 25|B. 17|C. 20|D. 15|B
+[BASICS]|Which function reads input from user?|A. scan()|B. read()|C. input()|D. get()|C
 [VARIABLES]|Variable is used to?|A. Store data|B. Print data|C. Delete data|D. None|A
 [VARIABLES]|Which data type stores text?|A. int|B. float|C. str|D. bool|C
 [VARIABLES]|Which of these is not a valid variable name?|A. my_var|B. _var1|C. 2var|D. var2|C
 [VARIABLES]|What is the correct way to assign value 10 to variable x?|A. x = 10|B. 10 = x|C. x == 10|D. x := 10|A
 [VARIABLES]|Which operator is used for assignment?|A. ==|B. =|C. +=|D. :=|B
+[VARIABLES]|Which of these is a floating point number?|A. 10|B. 10.5|C. '10'|D. True|B
+[VARIABLES]|Boolean data type stores?|A. Text|B. Numbers|C. True/False|D. None|C
+[VARIABLES]|Which of these is mutable?|A. String|B. List|C. Tuple|D. int|B
+[VARIABLES]|Which of these is immutable?|A. List|B. Dictionary|C. Tuple|D. Set|C
+[VARIABLES]|Variable names can start with?|A. Letter|B. Number|C. Special char|D. Space|A
+[VARIABLES]|Which is correct to declare multiple variables?|A. a=b=c=5|B. a,b,c=1,2,3|C. Both A & B|D. None|C
+[VARIABLES]|Type of variable x = 5.0?|A. int|B. float|C. str|D. bool|B
+[VARIABLES]|Type of variable y = "Hello"|A. str|B. int|C. float|D. bool|A
+[VARIABLES]|Which is valid assignment?|A. 2x=10|B. x2=10|C. x-2=10|D. x 2=10|B
+[VARIABLES]|Python variable names are case-sensitive?|A. Yes|B. No|C. Sometimes|D. None|A
 [CONDITIONS]|Which keyword is used for decision making?|A. if|B. for|C. while|D. def|A
-[CONDITIONS]|What is the output of: if 5>2: print("Yes")?|A. Yes|B. No|C. Error|D. 5|A
-[CONDITIONS]|Which of these is Python’s conditional statement?|A. for|B. if-else|C. def|D. break|B
 [CONDITIONS]|Which symbol is used for equality check?|A. =|B. ==|C. !=|D. ><|B
 [CONDITIONS]|Which statement executes if condition is false?|A. if|B. elif|C. else|D. while|C
+[CONDITIONS]|Which operator is logical AND?|A. &|B. and|C. &&|D. All|B
+[CONDITIONS]|Which operator is logical OR?|A. or|B. |||C. |B. &|A
+[CONDITIONS]|Python uses indentation for?|A. Loop|B. Block/Scope|C. Variable|D. Function|B
+[CONDITIONS]|if-elif-else is used for?|A. Loop|B. Conditional execution|C. Function|D. Module|B
+[CONDITIONS]|Which of these will execute if True?|A. if block|B. else block|C. elif block|D. None|A
+[CONDITIONS]|Which of these is NOT a comparison operator?|A. ==|B. !=|C. ===|D. >=|C
+[CONDITIONS]|Which of these checks inequality?|A. ==|B. !=|C. >=|D. <=|B
+[CONDITIONS]|if 5>2: print("Yes") → Output?|A. Yes|B. No|C. Error|D. 52|A
+[CONDITIONS]|else executes when?|A. Condition True|B. Condition False|C. Always|D. Never|B
+[CONDITIONS]|elif executes when?|A. Previous if/elif True|B. Previous if False|C. Always|D. Never|B
+[CONDITIONS]|Nested if is?|A. if inside if|B. else inside if|C. if inside else|D. else inside else|A
+[CONDITIONS]|Python does not have?|A. switch-case|B. if-else|C. for|D. while|A
 [LOOPS]|Which loop is used when number of iterations is known?|A. while|B. for|C. if|D. switch|B
 [LOOPS]|Which loop is used when condition is true?|A. for|B. while|C. do-while|D. switch|B
-[LOOPS]|Which keyword is used to skip current iteration?|A. break|B. continue|C. pass|D. exit|B
-[LOOPS]|Which keyword is used to terminate a loop?|A. stop|B. break|C. continue|D. pass|B
-[LOOPS]|Which function is used to iterate over sequence?|A. range()|B. len()|C. print()|D. input()|A
+[LOOPS]|Which keyword skips current iteration?|A. break|B. continue|C. pass|D. exit|B
+[LOOPS]|Which keyword terminates a loop?|A. stop|B. break|C. continue|D. pass|B
+[LOOPS]|range(5) generates?|A. 0 to 4|B. 0 to 5|C. 1 to 5|D. 1 to 4|A
+[LOOPS]|Which loop has else block?|A. for|B. while|C. Both|D. None|C
+[LOOPS]|Which function is used to iterate?|A. range()|B. len()|C. print()|D. input()|A
+[LOOPS]|Infinite loop keyword?|A. while True|B. for True|C. loop|D. repeat|A
+[LOOPS]|Pass keyword does?|A. Skip code|B. Stop program|C. Continue|D. None|A
+[LOOPS]|Which statement breaks loop immediately?|A. break|B. continue|C. pass|D. stop|A
+[LOOPS]|Loop inside loop?|A. Nested loop|B. Inner loop|C. Outer loop|D. All|A
+[LOOPS]|Which function stops loop iteration and moves next?|A. continue|B. break|C. pass|D. stop|A
+[LOOPS]|For loop with list?|A. for i in list|B. for i to list|C. for each list|D. foreach|A
+[LOOPS]|While loop executes?|A. Condition True|B. Condition False|C. Once|D. Never|A
+[LOOPS]|Which loop is used for iterating dictionary?|A. for|B. while|C. do-while|D. loop|A
 [FUNCTIONS]|Which keyword is used to define function?|A. func|B. def|C. function|D. lambda|B
 [FUNCTIONS]|What is return statement used for?|A. Exit program|B. End function|C. Return value|D. None|C
-[FUNCTIONS]|Which symbol is used to call a function?|A. {}|B. ()|C. []|D. <>|B
-[FUNCTIONS]|Lambda functions are also called?|A. Anonymous functions|B. Named functions|C. Recursive functions|D. Main functions|A
-[FUNCTIONS]|How many types of arguments are there in Python?|A. 3|B. 4|C. 5|D. 6|B
+[FUNCTIONS]|Which symbol is used to call function?|A. {}|B. ()|C. []|D. <>|B
+[FUNCTIONS]|Lambda functions are called?|A. Anonymous|B. Named|C. Recursive|D. Main|A
+[FUNCTIONS]|How many types of arguments?|A. 3|B. 4|C. 5|D. 6|B
+[FUNCTIONS]|Function without return returns?|A. None|B. 0|C. ""|D. False|A
+[FUNCTIONS]|Arguments passed by?|A. Value|B. Reference|C. Both|D. None|B
+[FUNCTIONS]|Nested functions allowed?|A. Yes|B. No|C. Sometimes|D. Never|A
+[FUNCTIONS]|Default argument allowed?|A. Yes|B. No|C. Sometimes|D. Never|A
+[FUNCTIONS]|Keyword arguments allowed?|A. Yes|B. No|C. Sometimes|D. Never|A
+[FUNCTIONS]|Which calls a function?|A. function_name()|B. call function|C. {}|D. <>|A
+[FUNCTIONS]|Can a function return multiple values?|A. Yes|B. No|C. Sometimes|D. Never|A
+[FUNCTIONS]|Can a function be recursive?|A. Yes|B. No|C. Sometimes|D. Never|A
+[FUNCTIONS]|Which keyword inside function?|A. global|B. local|C. None|D. Both|A
+[FUNCTIONS]|Which statement ends function?|A. return|B. stop|C. exit|D. break|A
 [OOPS]|OOPS stands for?|A. Object Oriented Programming System|B. Open Object Program|C. None|D. Only Python|A
 [OOPS]|Constructor method?|A. __start__|B. __init__|C. __main__|D. __run__|B
 [OOPS]|Which concept is for code reuse?|A. Encapsulation|B. Polymorphism|C. Inheritance|D. Abstraction|C
 [OOPS]|Which concept hides data from user?|A. Inheritance|B. Encapsulation|C. Polymorphism|D. Abstraction|B
 [OOPS]|Which keyword is used to create class?|A. class|B. def|C. function|D. module|A
-[EXCEPTIONS]|Which keyword is used to handle exceptions?|A. try|B. except|C. finally|D. All of these|D
-[EXCEPTIONS]|Which statement executes always in exceptions?|A. try|B. except|C. finally|D. else|C
-[EXCEPTIONS]|Which error occurs when dividing by zero?|A. ValueError|B. ZeroDivisionError|C. TypeError|D. NameError|B
-[EXCEPTIONS]|Which statement executes if no exception occurs?|A. try|B. else|C. finally|D. except|B
-[EXCEPTIONS]|Which keyword is used to manually raise exception?|A. throw|B. raise|C. create|D. exception|B
+[OOPS]|Polymorphism allows?|A. Same name different functions|B. Same function same name|C. Overloading only|D. None|A
+[OOPS]|Encapsulation is?|A. Hiding data|B. Reusing code|C. Inheritance|D. None|A
+[OOPS]|Inheritance allows?|A. Reuse code|B. Hiding data|C. Only objects|D. None|A
+[OOPS]|Object is?|A. Instance of class|B. Function|C. Variable|D. Module|A
+[OOPS]|Method is?|A. Function inside class|B. Function|C. Object|D. Variable|A
+[EXCEPTIONS]|Which keyword handles exceptions?|A. try|B. except|C. finally|D. All of these|D
+[EXCEPTIONS]|Which executes always?|A. try|B. except|C. finally|D. else|C
+[EXCEPTIONS]|Which error divides by zero?|A. ValueError|B. ZeroDivisionError|C. TypeError|D. NameError|B
+[EXCEPTIONS]|Which executes if no exception?|A. try|B. else|C. finally|D. except|B
+[EXCEPTIONS]|Keyword to manually raise exception?|A. throw|B. raise|C. create|D. exception|B
+[EXCEPTIONS]|Which catches multiple exceptions?|A. except A,B|B. except (A,B)|C. try except|D. None|B
+[EXCEPTIONS]|Which is correct syntax?|A. try:...except|B. try{}catch|C. try()except()|D. try end|A
+[EXCEPTIONS]|Which block executes first?|A. try|B. except|C. finally|D. else|A
+[EXCEPTIONS]|Which block executes last?|A. try|B. except|C. finally|D. else|C
+[EXCEPTIONS]|Which statement raises exception?|A. raise|B. try|C. catch|D. finally|A
+[EXCEPTIONS]|Which exception occurs for invalid index?|A. IndexError|B. ValueError|C. KeyError|D. NameError|A
+[EXCEPTIONS]|Which exception occurs for invalid key?|A. KeyError|B. IndexError|C. ValueError|D. NameError|A
+[EXCEPTIONS]|Which exception occurs for invalid type?|A. TypeError|B. IndexError|C. ValueError|D. NameError|A
+[EXCEPTIONS]|Which statement ensures cleanup?|A. finally|B. except|C. else|D. try|A
+[EXCEPTIONS]|Which keyword ignores exception?|A. pass|B. break|C. continue|D. None|A
