@@ -1,0 +1,35 @@
+[BASICS]|What is Python?|A. Snake|B. Programming Language|C. Game|D. OS|B
+[BASICS]|Who developed Python?|A. Elon Musk|B. Guido van Rossum|C. Dennis Ritchie|D. James Gosling|B
+[BASICS]|Python is which type of language?|A. High-level|B. Low-level|C. Machine language|D. Assembly|A
+[BASICS]|Which file extension is used for Python files?|A. .java|B. .py|C. .cpp|D. .txt|B
+[BASICS]|Which symbol is used for comments in Python?|A. //|B. #|C. /*|D. <!--|B
+[VARIABLES]|Variable is used to?|A. Store data|B. Print data|C. Delete data|D. None|A
+[VARIABLES]|Which data type stores text?|A. int|B. float|C. str|D. bool|C
+[VARIABLES]|Which of these is not a valid variable name?|A. my_var|B. _var1|C. 2var|D. var2|C
+[VARIABLES]|What is the correct way to assign value 10 to variable x?|A. x = 10|B. 10 = x|C. x == 10|D. x := 10|A
+[VARIABLES]|Which operator is used for assignment?|A. ==|B. =|C. +=|D. :=|B
+[CONDITIONS]|Which keyword is used for decision making?|A. if|B. for|C. while|D. def|A
+[CONDITIONS]|What is the output of: if 5>2: print("Yes")?|A. Yes|B. No|C. Error|D. 5|A
+[CONDITIONS]|Which of these is Python’s conditional statement?|A. for|B. if-else|C. def|D. break|B
+[CONDITIONS]|Which symbol is used for equality check?|A. =|B. ==|C. !=|D. ><|B
+[CONDITIONS]|Which statement executes if condition is false?|A. if|B. elif|C. else|D. while|C
+[LOOPS]|Which loop is used when number of iterations is known?|A. while|B. for|C. if|D. switch|B
+[LOOPS]|Which loop is used when condition is true?|A. for|B. while|C. do-while|D. switch|B
+[LOOPS]|Which keyword is used to skip current iteration?|A. break|B. continue|C. pass|D. exit|B
+[LOOPS]|Which keyword is used to terminate a loop?|A. stop|B. break|C. continue|D. pass|B
+[LOOPS]|Which function is used to iterate over sequence?|A. range()|B. len()|C. print()|D. input()|A
+[FUNCTIONS]|Which keyword is used to define function?|A. func|B. def|C. function|D. lambda|B
+[FUNCTIONS]|What is return statement used for?|A. Exit program|B. End function|C. Return value|D. None|C
+[FUNCTIONS]|Which symbol is used to call a function?|A. {}|B. ()|C. []|D. <>|B
+[FUNCTIONS]|Lambda functions are also called?|A. Anonymous functions|B. Named functions|C. Recursive functions|D. Main functions|A
+[FUNCTIONS]|How many types of arguments are there in Python?|A. 3|B. 4|C. 5|D. 6|B
+[OOPS]|OOPS stands for?|A. Object Oriented Programming System|B. Open Object Program|C. None|D. Only Python|A
+[OOPS]|Constructor method?|A. __start__|B. __init__|C. __main__|D. __run__|B
+[OOPS]|Which concept is for code reuse?|A. Encapsulation|B. Polymorphism|C. Inheritance|D. Abstraction|C
+[OOPS]|Which concept hides data from user?|A. Inheritance|B. Encapsulation|C. Polymorphism|D. Abstraction|B
+[OOPS]|Which keyword is used to create class?|A. class|B. def|C. function|D. module|A
+[EXCEPTIONS]|Which keyword is used to handle exceptions?|A. try|B. except|C. finally|D. All of these|D
+[EXCEPTIONS]|Which statement executes always in exceptions?|A. try|B. except|C. finally|D. else|C
+[EXCEPTIONS]|Which error occurs when dividing by zero?|A. ValueError|B. ZeroDivisionError|C. TypeError|D. NameError|B
+[EXCEPTIONS]|Which statement executes if no exception occurs?|A. try|B. else|C. finally|D. except|B
+[EXCEPTIONS]|Which keyword is used to manually raise exception?|A. throw|B. raise|C. create|D. exception|B
